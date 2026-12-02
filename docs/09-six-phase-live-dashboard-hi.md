@@ -20,9 +20,11 @@
 - [x] दृश्य 21–30 शूटिंग पैकेज
 - [x] दृश्य-दर-दृश्य कैमरा, संवाद, ध्वनि और जनरेशन निर्देश
 - [x] मास्टर कैमरा, साउंड, VFX और पोस्ट-प्रोडक्शन ब्लूप्रिंट
-- [ ] मूल 27-दृश्य screenplay को स्वीकृत 30-दृश्य कहानी के साथ पूरी तरह reconcile करना
-- [ ] सभी 30 दृश्यों की कुल अवधि को 90:00 पर final timing pass
-**स्थिति:** विस्तृत shooting-package लेखन पूरा; screenplay reconciliation और final timing शेष।
+- [x] 27-दृश्य draft और 30-दृश्य shooting packages का reconciliation map बनाया (`docs/11-master-30-scene-continuity-and-timing-hi.md`)
+- [x] 30 दृश्यों की editorial timing योजना 90:00 पर संतुलित की
+- [ ] revised 30-दृश्य dialogue screenplay को map के अनुसार पूरा लिखना और proofread करना
+- [ ] सभी संवाद, transitions और shot durations का final screenplay lock
+**स्थिति:** shooting packages, reconciliation map और 90:00 timing plan तैयार; revised full dialogue screenplay और final approval शेष।
 
 ### Phase 3 — Character, Location और Voice Assets
 - [x] मुख्य पात्रों की text character bible
