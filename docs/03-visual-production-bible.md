@@ -36,11 +36,11 @@ Record:
 - props and weapon positions
 - emotional state and physical injuries
 - screen direction and eyeline
-- dialogue line and audio take
+- Hindi dialogue line and audio take
 - previous/next shot match notes
 
 ## AUDIO
-All spoken lines must be Hindi. Use one consistent voice identity per character, natural performance, clean dialogue recording, accurate lip synchronization, ambience, foley and original score. Do not reuse copyrighted movie music.
+All spoken lines, narration and voice-over must be Hindi. Use one consistent voice identity per character, natural performance, clean dialogue recording, accurate lip synchronization, ambience and sound effects. **No songs or sung musical sequences** are permitted. Any non-vocal background sound must support the scene without becoming a song. Do not reuse copyrighted movie audio.
 
 ## EDITING AND QC
 - Maintain screen direction and spatial geography.
