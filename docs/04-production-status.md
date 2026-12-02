@@ -15,7 +15,7 @@
 - [x] No-songs requirement fixed
 - [x] 30-scene / three-act story structure locked (Scenes 01–10, 11–20, 21–30)
 - [x] Detailed Hindi shooting package for scenes 01–10 added: dialogue, shot plans, sound notes and AI video prompts\n- [x] Detailed Hindi shooting package for scenes 11–20 added: dialogue, camera movement, realistic SFX/ambience and AI video prompts
-- [ ] Rendered final turnaround sheets for all principal cast
+- [x] Phase 3 character/location/voice asset register and generation briefs added\n- [ ] Rendered final turnaround sheets for all principal cast
 - [x] Scenes 21–30 expanded to the same shooting-package level
 - [ ] Reconcile the original 27-scene screenplay draft with the approved 30-scene structure and complete the 90-minute dialogue/timing pass\n- [x] Master Hindi sound design, VFX, camera and post-production blueprint added
 - [ ] Per-shot reference images and generation assets
