@@ -16,5 +16,5 @@ Photorealistic, high-detail dark-fantasy cinema inspired by the supplied Medusa 
 **The entire film is in Hindi:** all spoken dialogue, narration, voice-over, subtitles, and on-screen text.
 **There will be no songs** in the movie: no sung tracks, musical numbers, or song sequences.
 
-## Important production note
+## Production packages\n- Scenes 01–10 shooting package: `docs/05-scenes-01-to-10-shooting-package-hi.md`\n- Scenes 11–20 shooting package: `docs/06-scenes-11-to-20-shooting-package-hi.md`\n- Scenes 21–30 shooting package: `docs/07-scenes-21-to-30-shooting-package-hi.md`\n- Master sound/VFX/camera blueprint: `docs/08-master-sound-vfx-camera-blueprint-hi.md`\n- Six-phase production dashboard: `docs/09-six-phase-live-dashboard-hi.md`\n- Phase 3 asset register: `docs/10-phase-3-asset-register-hi.md`\n\n## Important production note
 This repository contains development documents, not a rendered movie. A 90-minute film requires generation of individual shots, voice/audio production, editing, continuity checks, and final export. No movie is marked complete until a playable final MP4 has actually been rendered and checked.
