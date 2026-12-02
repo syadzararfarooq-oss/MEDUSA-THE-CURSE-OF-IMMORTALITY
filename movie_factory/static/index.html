@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medusa Movie Factory</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#090b10;color:#f4f4f5;font:16px system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:22px}.panel{background:#141923;border:1px solid #303846;border-radius:16px;padding:18px;margin:14px 0}
+h1{font-size:clamp(25px,6vw,38px);margin:4px 0}p,.muted{color:#aab3c2}.warning{color:#ffd27a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.scene{background:#0e131c;border:1px solid #303846;border-radius:12px;padding:12px}.scene strong{display:block;margin-bottom:8px}
+input,button{font:inherit}input{max-width:100%}button,.download{display:inline-block;background:#b91c1c;color:white;border:0;border-radius:10px;padding:12px 16px;font-weight:700;text-decoration:none;margin:6px 6px 6px 0}
+button:disabled{opacity:.5}.bar{height:9px;background:#303846;border-radius:9px;overflow:hidden}.bar span{display:block;height:100%;background:#16a34a;width:0}
+small{color:#aab3c2}.status{font-weight:700}
+</style></head>
+<body><main>
+<h1>मेडूसा: अमरता का श्राप</h1><p>Movie Factory · 30 सीन · हिंदी · बिना गानों के</p>
+<div class="panel"><h2>प्रोडक्शन स्थिति</h2><div id="summary" class="status">लोड हो रहा है…</div><div class="bar"><span id="progress"></span></div><p class="warning" id="notice">यह टूल अपलोड की गई वीडियो क्लिप जोड़ता है। यह खुद AI फुटेज जनरेट नहीं करता।</p></div>
+<div class="panel"><h2>सीन की वीडियो क्लिप अपलोड करें</h2><p>हर सीन की एक या अधिक MP4/MOV/WebM क्लिप चुनें। सभी 30 सीन की फुटेज मिलने पर Rough Cut बनाया जा सकेगा।</p>
+<div id="scenes" class="grid"></div></div>
+<div class="panel"><h2>पूरी फिल्म बनाएं</h2><p>यह बटन 30 सीन की क्लिप को क्रम से जोड़कर MP4 बनाएगा। क्लिप्स में पहले से मौजूद संवाद/साउंड ही रहेंगे।</p>
+<button id="render" onclick="renderMovie()">Rough Cut बनाएं</button><a id="download" class="download" href="/api/download" hidden>पूरी MP4 डाउनलोड करें</a><p id="message" aria-live="polite"></p></div>
+</main>
+<script>
+async function refresh(){const r=await fetch('/api/status');const d=await r.json();document.getElementById('summary').textContent=d.scenes_with_footage+' / 30 सीन में फुटेज अपलोड है'+(d.rough_cut_ready?' · MP4 तैयार':'');document.getElementById('progress').style.width=(d.scenes_with_footage/30*100)+'%';document.getElementById('notice').textContent=d.note+(d.ffmpeg_available?'':' FFmpeg इंस्टॉल नहीं है।');document.getElementById('download').hidden=!d.rough_cut_ready;
+document.getElementById('scenes').innerHTML=d.clips.map(s=>'<div class="scene"><strong>सीन '+String(s.scene).padStart(2,'0')+'</strong><small>'+s.clip_count+' क्लिप · '+(s.status==='ready'?'फुटेज मौजूद':'फुटेज बाकी')+'</small><p><input type="file" id="f'+s.scene+'" accept="video/*" multiple></p><button onclick="uploadScene('+s.scene+')">इस सीन की क्लिप अपलोड करें</button></div>').join('');}
+async function uploadScene(n){const el=document.getElementById('f'+n);if(!el.files.length){alert('पहले वीडियो चुनें');return}const fd=new FormData();for(const f of el.files)fd.append('files',f);const m=document.getElementById('message');m.textContent='सीन '+n+' अपलोड हो रहा है…';const r=await fetch('/api/upload/'+n,{method:'POST',body:fd});const d=await r.json();m.textContent=r.ok?'सीन '+n+' अपलोड हो गया':(d.detail||'अपलोड में समस्या');await refresh();}
+async function renderMovie(){const b=document.getElementById('render'),m=document.getElementById('message');b.disabled=true;m.textContent='पूरी फिल्म जोड़ी जा रही है। इसमें समय लग सकता है…';try{const r=await fetch('/api/render',{method:'POST'});const d=await r.json();if(!r.ok)throw new Error(d.detail||'Render असफल');m.textContent='Rough Cut तैयार है।';document.getElementById('download').hidden=false;}catch(e){m.textContent=e.message;}finally{b.disabled=false;await refresh();}}
+refresh();
+</script></body></html>
