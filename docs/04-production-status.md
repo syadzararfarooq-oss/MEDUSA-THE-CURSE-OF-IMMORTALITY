@@ -17,7 +17,7 @@
 - [x] Detailed Hindi shooting package for scenes 01–10 added: dialogue, shot plans, sound notes and AI video prompts\n- [x] Detailed Hindi shooting package for scenes 11–20 added: dialogue, camera movement, realistic SFX/ambience and AI video prompts
 - [ ] Rendered final turnaround sheets for all principal cast
 - [x] Scenes 21–30 expanded to the same shooting-package level
-- [ ] Full 90-minute dialogue screenplay and timing pass\n- [x] Master Hindi sound design, VFX, camera and post-production blueprint added
+- [ ] Reconcile the original 27-scene screenplay draft with the approved 30-scene structure and complete the 90-minute dialogue/timing pass\n- [x] Master Hindi sound design, VFX, camera and post-production blueprint added
 - [ ] Per-shot reference images and generation assets
 - [ ] Hindi voice identity and lip-sync tests
 - [ ] AI video clips generated for scenes 01–10
