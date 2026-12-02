@@ -4,7 +4,7 @@
 **Target runtime:** 90 minutes  
 **Film language:** Hindi throughout  
 **Songs:** None; no sung vocals or musical numbers  
-**Visual target:** Photorealistic dark-fantasy cinema
+**Visual target:** Photorealistic epic mythic dark-fantasy cinema with realistic cinematic sound design
 
 ## Verified work in repository
 - [x] Repository initialized with production documents
@@ -13,21 +13,21 @@
 - [x] Medusa cursed-look reference direction documented
 - [x] Hindi-only dialogue / narration / voice-over / subtitle policy fixed
 - [x] No-songs requirement fixed
-- [x] Initial 27-scene / three-act story structure documented
-- [x] Detailed Hindi shooting package for scenes 01–10 added: dialogue, shot plans, sound notes and AI video prompts
+- [x] 30-scene / three-act story structure locked (Scenes 01–10, 11–20, 21–30)
+- [x] Detailed Hindi shooting package for scenes 01–10 added: dialogue, shot plans, sound notes and AI video prompts\n- [x] Detailed Hindi shooting package for scenes 11–20 added: dialogue, camera movement, realistic SFX/ambience and AI video prompts
 - [ ] Rendered final turnaround sheets for all principal cast
-- [ ] Remaining scenes 11–27 expanded to the same shooting-package level
+- [ ] Scenes 21–30 expanded to the same shooting-package level
 - [ ] Full 90-minute dialogue screenplay and timing pass
 - [ ] Per-shot reference images and generation assets
 - [ ] Hindi voice identity and lip-sync tests
 - [ ] AI video clips generated for scenes 01–10
-- [ ] Remaining scene footage generated
+- [ ] Scene footage for all 30 scenes generated
 - [ ] Full edit, sound effects, instrumental-only score if needed, and Hindi subtitles
 - [ ] Continuity and quality-control review
 - [ ] Final MP4 export and full playback verification
 
 ## Honest progress reporting
-A written shooting package is pre-production work, not rendered footage. Scenes 01–10 have a detailed written production package, but no scene footage has been generated or playback-tested in this workflow. Do not claim the film or any scene video is complete until actual video files exist and have been checked.
+A written shooting package is pre-production work, not rendered footage. Scenes 01–20 now have detailed written shooting packages, but no scene footage has been generated or playback-tested in this workflow. Do not claim the film or any scene video is complete until actual video files exist and have been checked.
 
 ## Production phases
 1. Creative lock: story, cast, visual language, Hindi-only language and no-songs rules.
