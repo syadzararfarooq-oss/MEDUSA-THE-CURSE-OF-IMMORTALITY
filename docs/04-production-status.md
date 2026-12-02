@@ -2,36 +2,40 @@
 
 **Project:** MEDUSA: THE CURSE OF IMMORTALITY  
 **Target runtime:** 90 minutes  
-**Dialogue language:** Hindi only  
+**Film language:** Hindi throughout  
+**Songs:** None; no sung vocals or musical numbers  
 **Visual target:** Photorealistic dark-fantasy cinema
 
-## Verified status at this commit
+## Verified work in repository
 - [x] Repository initialized with production documents
 - [x] Main character roster selected
 - [x] Text character-lock specifications written
 - [x] Medusa cursed-look reference direction documented
-- [x] Hindi dialogue policy fixed
-- [x] Initial 27-scene / three-act structure documented
-- [ ] Rendered character turnaround sheets for all principal cast
-- [ ] Full dialogue screenplay expanded to a true 90-minute shooting script
-- [ ] Shot list, shot durations and per-shot generation prompts
-- [ ] Voice casting / voice samples and lip-sync tests
-- [ ] Location and set visual reference sheets
-- [ ] Scene generation
-- [ ] Scene assembly and sound mix
+- [x] Hindi-only dialogue / narration / voice-over / subtitle policy fixed
+- [x] No-songs requirement fixed
+- [x] Initial 27-scene / three-act story structure documented
+- [x] Detailed Hindi shooting package for scenes 01–10 added: dialogue, shot plans, sound notes and AI video prompts
+- [ ] Rendered final turnaround sheets for all principal cast
+- [ ] Remaining scenes 11–27 expanded to the same shooting-package level
+- [ ] Full 90-minute dialogue screenplay and timing pass
+- [ ] Per-shot reference images and generation assets
+- [ ] Hindi voice identity and lip-sync tests
+- [ ] AI video clips generated for scenes 01–10
+- [ ] Remaining scene footage generated
+- [ ] Full edit, sound effects, instrumental-only score if needed, and Hindi subtitles
 - [ ] Continuity and quality-control review
-- [ ] Final MP4 export and playback verification
+- [ ] Final MP4 export and full playback verification
 
 ## Honest progress reporting
-Document preparation is not the same as movie rendering. Do not report a percentage for a rendered movie until actual video assets exist and have been checked. Current state: development documentation has started; no film footage or final MP4 has been rendered.
+A written shooting package is pre-production work, not rendered footage. Scenes 01–10 have a detailed written production package, but no scene footage has been generated or playback-tested in this workflow. Do not claim the film or any scene video is complete until actual video files exist and have been checked.
 
 ## Production phases
-1. Creative lock: story, cast, visual language, Hindi dialogue.
-2. Pre-production: character sheets, location sheets, complete shooting screenplay, shot list.
+1. Creative lock: story, cast, visual language, Hindi-only language and no-songs rules.
+2. Pre-production: character sheets, location sheets, shooting screenplay, shot list and prompts.
 3. Asset tests: character identity, Hindi voice, lip sync, motion and visual consistency.
-4. Principal photography (AI generation): render all shots and maintain a continuity log.
-5. Post-production: edit, sound design, original score, subtitles, color grade.
-6. QC and delivery: inspect full runtime, audio sync, missing shots, final MP4 playback.
+4. AI production: render every shot and maintain a continuity log.
+5. Post-production: edit, sound design, optional instrumental score only, Hindi subtitles and color grade.
+6. QC and delivery: inspect full runtime, audio sync, missing shots and final MP4 playback.
 
 ## Final delivery gate
 Only mark the film complete when the assembled video file has the target runtime (or an explicitly approved alternate), has been played back and quality-checked, and the final MP4 download is available.
