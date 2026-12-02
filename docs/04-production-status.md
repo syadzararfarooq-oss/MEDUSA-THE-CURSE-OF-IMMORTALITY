@@ -17,7 +17,9 @@
 - [x] Detailed Hindi shooting package for scenes 01–10 added: dialogue, shot plans, sound notes and AI video prompts\n- [x] Detailed Hindi shooting package for scenes 11–20 added: dialogue, camera movement, realistic SFX/ambience and AI video prompts
 - [x] Phase 3 character/location/voice asset register and generation briefs added\n- [ ] Rendered final turnaround sheets for all principal cast
 - [x] Scenes 21–30 expanded to the same shooting-package level
-- [ ] Reconcile the original 27-scene screenplay draft with the approved 30-scene structure and complete the 90-minute dialogue/timing pass\n- [x] Master Hindi sound design, VFX, camera and post-production blueprint added
+- [x] Create a reconciliation map between the original 27-scene draft and approved 30-scene structure (`docs/11-master-30-scene-continuity-and-timing-hi.md`)
+- [x] Balance the 30-scene editorial timing plan to 90:00
+- [ ] Rewrite and proofread the complete revised 30-scene Hindi dialogue screenplay\n- [x] Master Hindi sound design, VFX, camera and post-production blueprint added
 - [ ] Per-shot reference images and generation assets
 - [ ] Hindi voice identity and lip-sync tests
 - [ ] AI video clips generated for scenes 01–10
@@ -27,7 +29,7 @@
 - [ ] Final MP4 export and full playback verification
 
 ## Honest progress reporting
-A written shooting package is pre-production work, not rendered footage. Scenes 01–30 now have detailed written shooting packages, but no scene footage has been generated or playback-tested in this workflow. Do not claim the film or any scene video is complete until actual video files exist and have been checked.
+A written shooting package is pre-production work, not rendered footage. Scenes 01–30 now have detailed written shooting packages and a 90:00 timing/reconciliation plan, but the revised full dialogue screenplay is not yet locked. No scene footage has been generated or playback-tested in this workflow. Do not claim the film or any scene video is complete until actual video files exist and have been checked.
 
 ## Production phases
 1. Creative lock: story, cast, visual language, Hindi-only language and no-songs rules.
