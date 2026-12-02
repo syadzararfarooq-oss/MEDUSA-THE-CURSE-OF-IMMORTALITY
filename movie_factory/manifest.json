@@ -1,0 +1,189 @@
+{
+  "title": "मेडूसा: अमरता का श्राप",
+  "runtime_target_seconds": 5400,
+  "language": "hi",
+  "songs": false,
+  "scene_count": 30,
+  "scenes": [
+    {
+      "number": 1,
+      "id": "scene-01",
+      "title": "सीन 01",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 2,
+      "id": "scene-02",
+      "title": "सीन 02",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 3,
+      "id": "scene-03",
+      "title": "सीन 03",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 4,
+      "id": "scene-04",
+      "title": "सीन 04",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 5,
+      "id": "scene-05",
+      "title": "सीन 05",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 6,
+      "id": "scene-06",
+      "title": "सीन 06",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 7,
+      "id": "scene-07",
+      "title": "सीन 07",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 8,
+      "id": "scene-08",
+      "title": "सीन 08",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 9,
+      "id": "scene-09",
+      "title": "सीन 09",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 10,
+      "id": "scene-10",
+      "title": "सीन 10",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 11,
+      "id": "scene-11",
+      "title": "सीन 11",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 12,
+      "id": "scene-12",
+      "title": "सीन 12",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 13,
+      "id": "scene-13",
+      "title": "सीन 13",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 14,
+      "id": "scene-14",
+      "title": "सीन 14",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 15,
+      "id": "scene-15",
+      "title": "सीन 15",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 16,
+      "id": "scene-16",
+      "title": "सीन 16",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 17,
+      "id": "scene-17",
+      "title": "सीन 17",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 18,
+      "id": "scene-18",
+      "title": "सीन 18",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 19,
+      "id": "scene-19",
+      "title": "सीन 19",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 20,
+      "id": "scene-20",
+      "title": "सीन 20",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 21,
+      "id": "scene-21",
+      "title": "सीन 21",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 22,
+      "id": "scene-22",
+      "title": "सीन 22",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 23,
+      "id": "scene-23",
+      "title": "सीन 23",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 24,
+      "id": "scene-24",
+      "title": "सीन 24",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 25,
+      "id": "scene-25",
+      "title": "सीन 25",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 26,
+      "id": "scene-26",
+      "title": "सीन 26",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 27,
+      "id": "scene-27",
+      "title": "सीन 27",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 28,
+      "id": "scene-28",
+      "title": "सीन 28",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 29,
+      "id": "scene-29",
+      "title": "सीन 29",
+      "status": "awaiting_footage"
+    },
+    {
+      "number": 30,
+      "id": "scene-30",
+      "title": "सीन 30",
+      "status": "awaiting_footage"
+    }
+  ]
+}
