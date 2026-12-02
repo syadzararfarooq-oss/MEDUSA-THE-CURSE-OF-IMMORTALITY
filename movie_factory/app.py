@@ -127,7 +127,7 @@ def render() -> dict[str, Any]:
     with concat_file.open("w", encoding="utf-8") as handle:
         for clip in ordered:
             escaped = str(clip.resolve()).replace("'", "'\\''")
-            handle.write(f"file '{escaped}'\\n")
+            handle.write(f"file '{escaped}'\n")
     command = [
         ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat_file),
         "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=24,format=yuv420p",
